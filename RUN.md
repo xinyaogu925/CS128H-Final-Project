@@ -29,7 +29,7 @@ cd CS128H-Final-Project
 3. Process the sample audio file into a WAV file:
 
 ```bash
-cargo run -- process --input input.m4a --output processed.wav --normalize --fade 0.1
+cargo run -- process --input music.m4a --output processed.wav --normalize --fade 0.1
 ```
 
 4. Encrypt the processed WAV file:
